@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+pandas
+librosa
+torch
+transformers
+scikit-learn
+pymongo
+soundfile
+firebase-admin
